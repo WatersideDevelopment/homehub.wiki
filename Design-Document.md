@@ -1,3 +1,3 @@
-[Design Concepts]
-[Commands]
-[Controls]
+* [Design-Concepts]
+* [Commands]
+* [Controls]
